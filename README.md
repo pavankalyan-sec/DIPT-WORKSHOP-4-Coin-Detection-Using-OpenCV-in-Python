@@ -162,6 +162,7 @@ plt.show()
 
 
 **Blurred image**
+
 <img width="207" height="212" alt="image" src="https://github.com/user-attachments/assets/faa4cc6e-2ed1-424a-855f-77c6dce1c729" />
 
 
